@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>6. Tags in Parameter file &mdash; CryDisGen v2.2.4 documentation</title>
+  <title>6. Tags in Parameter file &mdash; CryDisGen v2.2.3 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/custom.css?v=ae60bd02" />
@@ -15,7 +15,7 @@
     <link rel="shortcut icon" href="_static/favicon.png"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=b5d81189"></script>
+      <script src="_static/documentation_options.js?v=7e518144"></script>
       <script src="_static/doctools.js?v=fd6eb6e6"></script>
       <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
@@ -56,13 +56,13 @@
 
             
                 <option value="../2.2.4/"
-                    
-                        selected
                     >
                     v2.2.4
                 </option>
             
                 <option value="../2.2.3/"
+                    
+                        selected
                     >
                     v2.2.3
                 </option>
@@ -74,9 +74,6 @@
 
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
-<ul>
-<li class="toctree-l1"><a class="reference internal" href="Changelog.html">0. Changelog</a></li>
-</ul>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="Intro.html">1. Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Install.html">2. Download and Installation</a></li>
@@ -208,7 +205,9 @@ If this is unnecessary in your case, the vectors
 following the tags ‘-lx, -ly’ can be simply set to ‘Null/null’ as what follows. Note that
 the ‘Null/null’ value should be used at the same time for tags ‘-lx, -ly’. Otherwise,
 code will exit with an error.</p>
-<p>Tag ‘-ndisl’ accepts two arguments, and the second one is optional. If the second one is provided, it servers as a length scaling factor for the dislocation loop along the direction specified by the ‘-ly’ tag. If it is skipped, the default value, ‘1’, is used instead. With the second argument, it enables the construction of non-equilateral loops, such as a rectangular dislocation. See <a class="reference internal" href="Examp_helix_combined.html"><span class="doc">Example</span></a> page</p>
+<p>Tag ‘-ndisl’ can accept two arguments when <em>N</em> = 4, but accepts only one argument for other values of <em>N</em>. When only one argument with a value of 4 is specified, a square-shape dislocation is defined.
+If a second argument is provided further, it will serve as a length scaling factor for the edge oriented along the direction specified by the ‘-ly’ tag,
+thereby enabling the generation of rectangular loop configuration. See <a class="reference internal" href="Examp_helix_combined.html"><span class="doc">Example</span></a> page</p>
 </div>
 <div class="highlight-CryDisGen notranslate"><div class="highlight"><pre><span></span><span class="linenos">1</span><span class="n">-lx</span>      Null
 <span class="linenos">2</span><span class="n">-ly</span>      Null

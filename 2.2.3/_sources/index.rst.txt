@@ -40,13 +40,8 @@ User Guide
 
 .. toctree::
    :maxdepth: 2
-   :caption: Contents:
-
-   0. Changelog <Changelog>
-
-.. toctree::
-   :maxdepth: 2
    :numbered: 3
+   :caption: Contents:
 
    Intro
    Install
