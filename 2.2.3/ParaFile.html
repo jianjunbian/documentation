@@ -6,18 +6,18 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>5. Parameter file &mdash; CryDisGen v2.2.3 documentation</title>
+  <title>5. Parameter file &mdash; CryDisGen v2.2.4 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
-      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=e59714d7" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/custom.css?v=ae60bd02" />
 
   
     <link rel="shortcut icon" href="_static/favicon.png"/>
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
-      <script src="_static/documentation_options.js?v=7e518144"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/documentation_options.js?v=b5d81189"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
@@ -55,14 +55,14 @@
                 onchange="window.location.href=this.value">
 
             
-                <option value="/2.2.4/"
+                <option value="../2.2.4/"
+                    
+                        selected
                     >
                     v2.2.4
                 </option>
             
-                <option value="/2.2.3/"
-                    
-                        selected
+                <option value="../2.2.3/"
                     >
                     v2.2.3
                 </option>
@@ -74,6 +74,9 @@
 
         </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="Changelog.html">0. Changelog</a></li>
+</ul>
 <ul class="current">
 <li class="toctree-l1"><a class="reference internal" href="Intro.html">1. Introduction</a></li>
 <li class="toctree-l1"><a class="reference internal" href="Install.html">2. Download and Installation</a></li>
@@ -123,15 +126,15 @@
 <h1><span class="section-number">5. </span>Parameter file<a class="headerlink" href="#parameter-file" title="Link to this heading"></a></h1>
 <p>The paramater file is the central input of CryDisGen.</p>
 <p>It is a structured ASCII text file designed to supply configuration details for CryDisGen. It uses a line-based format with different tags which may be followed by values or stand alone, and includes comments for clarity. The file is divided into sections that describe the crystal region and the defects to be introduced. Below is an inferred breakdown of its structure and key characteristics:</p>
-<div class="highlight-CryDisGen notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="c">#lines starting with &#39;#&#39; are comments</span>
+<div class="highlight-CryDisGen notranslate"><div class="highlight"><pre><span></span><span class="linenos"> 1</span><span class="c">#lines starting with '#' are comments</span>
 <span class="linenos"> 2</span><span class="c">#crystal region definition</span>
 <span class="linenos"> 3</span><span class="k">Region</span>
 <span class="linenos"> 4</span><span class="n">-x</span>      1 -1  0      <span class="c"># lattice orientation along x-axis</span>
 <span class="linenos"> 5</span><span class="n">-y</span>      1  1  0      <span class="c"># lattice orientation along y-axis</span>
 <span class="linenos"> 6</span><span class="n">-z</span>      0  0  1      <span class="c"># lattice orientation along z-axis</span>
 <span class="linenos"> 7</span><span class="n">-lat</span>    3.615        <span class="c"># lattice constant</span>
-<span class="linenos"> 8</span><span class="n">-pbc</span>    1  1  1      <span class="c"># boundary condition flags along x/y/z-axes: &#39;1&#39; for periodic, &#39;0&#39;for non-periodic</span>
-<span class="hll"><span class="linenos"> 9</span><span class="n">-nu</span>     0.33         <span class="c"># Poisson&#39;s ratio. **This option is supported only in Version 2.0 and later.**</span>
+<span class="linenos"> 8</span><span class="n">-pbc</span>    1  1  1      <span class="c"># boundary condition flags along x/y/z-axes: '1' for periodic, '0'for non-periodic</span>
+<span class="hll"><span class="linenos"> 9</span><span class="n">-nu</span>     0.33         <span class="c"># Poisson's ratio. **This option is supported only in Version 2.0 and later.**</span>
 </span><span class="linenos">10</span>                     <span class="c"># When this tag is specified, the displacement field used to construct dislocation</span>
 <span class="linenos">11</span>                     <span class="c"># includes both plastic and elastic contributions. When omitted, only the plastic</span>
 <span class="linenos">12</span>                     <span class="c"># contribution is applied.</span>
@@ -144,7 +147,7 @@
 <span class="linenos">19</span><span class="k">Tetrahedron</span>          <span class="c"># label for tetrahedron section</span>
 <span class="linenos">20</span><span class="n">-tc</span>     0. 0. 0.     <span class="c"># center of the bottom face of the tetrahedron</span>
 <span class="linenos">21</span><span class="n">-tr</span>     40           <span class="c"># radius of the circumscribed circle of the bottom face</span>
-<span class="linenos">22</span><span class="n">-tnorm</span> -1 -1 -1      <span class="c"># outward normal direction at the tetrahedron&#39;s bottom face</span>
+<span class="linenos">22</span><span class="n">-tnorm</span> -1 -1 -1      <span class="c"># outward normal direction at the tetrahedron's bottom face</span>
 <span class="linenos">23</span><span class="n">-lxt</span>    1 -1  0      <span class="c"># local x-axis at the bottom face</span>
 <span class="linenos">24</span><span class="n">-lyt</span>   -1 -1  2      <span class="c"># local y-axis at the bottom face</span>
 <span class="linenos">25</span>
