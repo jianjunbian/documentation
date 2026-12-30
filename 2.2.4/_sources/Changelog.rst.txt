@@ -5,16 +5,16 @@ Change log
 Version 2.2.4 (Dec. 2026)
 -------------------------
 
-* Modify tag '-ndisl': 
+* Modification of tag '-ndisl' : 
 
-    If appended, the second parameter servers as a scaling factor for the dislocation loop along the direction specified by '-ly'. In the old version, the scaling factgor was only used for a square-shape dislocation loop, i.e., the first parameter 'N' is set to 4, and this restrication is removed in the new vesion.
+    If appended, the second argument of tag '-ndisl' servers as a scaling factor for a dislocation loop along the direction specified by '-ly'. In the old versions, the scaling factor was only used for a square-shape dislocation loop, i.e., the first parameter 'N' was set to 4. In the new version, this restriction is removed, and any dislocation loop can be scaled along the '-ly' direction by setting up a proper scaling factor. See the page :doc:`Tags in Parameter file <Tags>` for more details.
 
 Version 2.2.3 (Oct. 2026)
 -------------------------
 
-* Periodic boundary condition: 
+* Bug fixes : 
 
-    Periodic boundary condistions (PBCs) are not properly implemented in some functions, and have been fixed in this version. 
+    Periodic boundary condistions (PBCs) are not properly implemented in some functions, which have been fixed in this version. 
 
    
 

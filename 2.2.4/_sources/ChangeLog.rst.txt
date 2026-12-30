@@ -9,9 +9,6 @@ Version 2.2.4 (Dec. 2026)
 
     If appended, the second parameter servers as a scaling factor for the dislocation loop along the direction specified by '-ly'. In the old version, the scaling factgor was only used for a square-shape dislocation loop, i.e., the first parameter 'N' is set to 4, and this restrication is removed in the new vesion.
 
-Version 2.2.3 (Oct. 2026)
--------------------------
-
 * Periodic boundary condition: 
 
     Periodic boundary condistions (PBCs) are not properly implemented in some functions, and have been fixed in this version. 

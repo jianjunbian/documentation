@@ -106,7 +106,7 @@ Parameter tags
    the 'Null/null' value should be used at the same time for tags '-lx, -ly'. Otherwise,
    code will exit with an error.
    
-   Tag '-ndisl' accepts two arguments, and the second one is optional. If the second one is provided, it servers as a length scaling factor for the dislocation loop along the direction specified by the ‘-ly’ tag. If it is skipped, the default value, '1', is used instead. With the second argument, it enables the construction of non-equilateral loops, such as a rectangular dislocation. See :doc:`Example <Examp_helix_combined>` page
+   Tag '-ndisl' accepts two arguments, and the second one is optional. If the second one is provided, it servers as a length scaling factor for the dislocation loop along the direction specified by the ‘-ly’ tag. If it is greater than 1.0, the size of dislocation loop along the '-ly' direction is scaled up, and scaled down if it is less than 1.0. If the scaling factor is skipped, a default value, '1.0', is used instead. With the second argument, it enables the construction of non-equilateral loops, such as a rectangular dislocation. See :doc:`Example <Examp_helix_combined>` page
 
 .. code-block:: CryDisGen
    :linenos:
